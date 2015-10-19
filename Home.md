@@ -1,6 +1,3 @@
-Facebook Group Links
-====================
-
 This repo contains code which consumes FaceBook Graph APIs, for fetching various links shared in private groups, and convert that data into as useful view as possible, to save time of group members.
 It also, provides a way to make your group "Public" (as much required), without adding external member into group.
 
