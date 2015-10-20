@@ -1,8 +1,9 @@
 This is privacy policy document needed for app approval of Facebook's app.
 
 URLs
-http://www.okrdx.com/files/osdc/
-http://www.okrdx.com/files/music/
+
+* http://www.okrdx.com/files/osdc/
+* http://www.okrdx.com/files/music/
 
 
 -------------------------------------
